@@ -1,0 +1,90 @@
+{
+  "id": "bi512_rf500_trainonly_balanced_5fold_10seed",
+  "frozen_utc": "2026-11-20",
+  "scenarios": [
+    "full"
+  ],
+  "primary_RF": "full",
+  "expected_PCA_dimensions": {
+    "full": {
+      "B_chi": 120,
+      "SP_chi": 480
+    }
+  },
+  "diagram_counts": {
+    "full": {
+      "B_chi": 6,
+      "SP_chi": 24
+    }
+  },
+  "PCA": {
+    "whiten": false,
+    "components_per_block": 20,
+    "rf_std_threshold": 1e-12,
+    "rf_clip": [
+      -8,
+      8
+    ]
+  },
+  "RF": {
+    "n_estimators": 500,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "bootstrap": true,
+    "class_weight": "balanced",
+    "random_state": 0,
+    "n_jobs": 1
+  },
+  "HC": {
+    "linkage": "ward",
+    "metric": "euclidean",
+    "n_clusters": 12
+  },
+  "resources": {
+    "workers": 2,
+    "threads_per_worker": 1
+  },
+  "geometry": {
+    "status": "ready",
+    "backend": "Chalc 15.0.1 / Phimaker 0.5.0",
+    "distance_checkpoint": "runs/<RUN_NAME>/main/statistical_analysis/class_separability/distances/Bi512",
+    "diagram_directory": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512"
+  },
+  "interval_filter": "finite death-birth > where(abs(death)>0.01,1e-8,1e-12) + 1e-5*abs(death); essential intervals retained",
+  "model_environment": {
+    "python": "3.13.15",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.0",
+    "scipy": "1.18.1"
+  },
+  "rf_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "evaluation": {
+    "fold_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_repeats": 1,
+    "selection": "Fixed released condition-grouped partition in runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/folds/00.npz through 04.npz",
+    "grouping": "simulation condition",
+    "aggregation": "Equal mean of five test-fold macro-F1 scores within each RF seed, then equal mean over ten seeds"
+  },
+  "prediction_rule": "classes_[argmax(probability)]; first class in classes_ wins exact ties",
+  "PI_range": "training PD maxima per fold + 6 sigma; pixel width 0.1; fixed for test and all seeds"
+}

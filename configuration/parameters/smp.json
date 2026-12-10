@@ -1,0 +1,45 @@
+{
+  "targets": [
+    "mu",
+    "alpha",
+    "homo",
+    "lumo",
+    "gap",
+    "r2",
+    "zpve",
+    "cv",
+    "u0_atom",
+    "u298_atom",
+    "h298_atom",
+    "g298_atom"
+  ],
+  "units": {
+    "mu": "D",
+    "alpha": "bohr^3",
+    "homo": "eV",
+    "lumo": "eV",
+    "gap": "eV",
+    "r2": "bohr^2",
+    "zpve": "meV",
+    "cv": "cal/(mol K)",
+    "u0_atom": "eV",
+    "u298_atom": "eV",
+    "h298_atom": "eV",
+    "g298_atom": "eV"
+  },
+  "factors": {
+    "homo": 27.2114,
+    "lumo": 27.2114,
+    "gap": 27.2114,
+    "zpve": 27211.4,
+    "u0_atom": 27.2114,
+    "u298_atom": 27.2114,
+    "h298_atom": 27.2114,
+    "g298_atom": 27.2114,
+    "mu": 1.0,
+    "alpha": 1.0,
+    "r2": 1.0,
+    "cv": 1.0
+  },
+  "interval_filter": "finite death-birth > where(abs(death)>0.01,1e-8,1e-12) + 1e-5*abs(death); essential intervals retained"
+}

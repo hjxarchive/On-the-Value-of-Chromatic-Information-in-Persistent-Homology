@@ -1,0 +1,359 @@
+{
+  "source_matrix": "SOURCE_ARCHIVE/experiments/bi512_bhaskar_pca_ward_20261025/inputs/SP.npy",
+  "source_grid": "SOURCE_ARCHIVE/experiments/pi_bhaskar_revectorization_20261025/pd_range_run/grids/Bi512.json",
+  "data_version": "corrected PI: covariance .05 I, pixel width .1",
+  "layouts": {
+    "B_chi": {
+      "blocks": [
+        {
+          "inclusion": 0,
+          "slot": "domain",
+          "degree": 0,
+          "source_key": "sub0__domain__H0",
+          "output_start": 0,
+          "output_end": 77,
+          "source_start": 5549,
+          "source_end": 5626,
+          "width": 77
+        },
+        {
+          "inclusion": 0,
+          "slot": "domain",
+          "degree": 1,
+          "source_key": "sub0__domain__H1",
+          "output_start": 77,
+          "output_end": 5549,
+          "source_start": 5626,
+          "source_end": 11098,
+          "width": 5472
+        },
+        {
+          "inclusion": 0,
+          "slot": "codomain",
+          "degree": 0,
+          "source_key": "codomain__H0",
+          "output_start": 5549,
+          "output_end": 5626,
+          "source_start": 0,
+          "source_end": 77,
+          "width": 77
+        },
+        {
+          "inclusion": 0,
+          "slot": "codomain",
+          "degree": 1,
+          "source_key": "codomain__H1",
+          "output_start": 5626,
+          "output_end": 11098,
+          "source_start": 77,
+          "source_end": 5549,
+          "width": 5472
+        },
+        {
+          "inclusion": 1,
+          "slot": "domain",
+          "degree": 0,
+          "source_key": "sub1__domain__H0",
+          "output_start": 11098,
+          "output_end": 11175,
+          "source_start": 11098,
+          "source_end": 11175,
+          "width": 77
+        },
+        {
+          "inclusion": 1,
+          "slot": "domain",
+          "degree": 1,
+          "source_key": "sub1__domain__H1",
+          "output_start": 11175,
+          "output_end": 16647,
+          "source_start": 11175,
+          "source_end": 16647,
+          "width": 5472
+        }
+      ],
+      "columns": 16647,
+      "diagram_count": 6,
+      "removed_repeated_sources": [
+        "codomain__H0",
+        "codomain__H1"
+      ],
+      "target_PCA": 120
+    },
+    "SP_chi": {
+      "blocks": [
+        {
+          "inclusion": 0,
+          "slot": "domain",
+          "degree": 0,
+          "source_key": "sub0__domain__H0",
+          "output_start": 0,
+          "output_end": 77,
+          "source_start": 5549,
+          "source_end": 5626,
+          "width": 77
+        },
+        {
+          "inclusion": 0,
+          "slot": "domain",
+          "degree": 1,
+          "source_key": "sub0__domain__H1",
+          "output_start": 77,
+          "output_end": 5549,
+          "source_start": 5626,
+          "source_end": 11098,
+          "width": 5472
+        },
+        {
+          "inclusion": 0,
+          "slot": "codomain",
+          "degree": 0,
+          "source_key": "codomain__H0",
+          "output_start": 5549,
+          "output_end": 5626,
+          "source_start": 0,
+          "source_end": 77,
+          "width": 77
+        },
+        {
+          "inclusion": 0,
+          "slot": "codomain",
+          "degree": 1,
+          "source_key": "codomain__H1",
+          "output_start": 5626,
+          "output_end": 11098,
+          "source_start": 77,
+          "source_end": 5549,
+          "width": 5472
+        },
+        {
+          "inclusion": 0,
+          "slot": "kernel",
+          "degree": 0,
+          "source_key": "sub0__kernel__H0",
+          "output_start": 11098,
+          "output_end": 16180,
+          "source_start": 16647,
+          "source_end": 21729,
+          "width": 5082
+        },
+        {
+          "inclusion": 0,
+          "slot": "kernel",
+          "degree": 1,
+          "source_key": "sub0__kernel__H1",
+          "output_start": 16180,
+          "output_end": 21652,
+          "source_start": 21729,
+          "source_end": 27201,
+          "width": 5472
+        },
+        {
+          "inclusion": 0,
+          "slot": "image",
+          "degree": 0,
+          "source_key": "sub0__image__H0",
+          "output_start": 21652,
+          "output_end": 21729,
+          "source_start": 27201,
+          "source_end": 27278,
+          "width": 77
+        },
+        {
+          "inclusion": 0,
+          "slot": "image",
+          "degree": 1,
+          "source_key": "sub0__image__H1",
+          "output_start": 21729,
+          "output_end": 27201,
+          "source_start": 27278,
+          "source_end": 32750,
+          "width": 5472
+        },
+        {
+          "inclusion": 0,
+          "slot": "cokernel",
+          "degree": 0,
+          "source_key": "sub0__cokernel__H0",
+          "output_start": 27201,
+          "output_end": 27278,
+          "source_start": 32750,
+          "source_end": 32827,
+          "width": 77
+        },
+        {
+          "inclusion": 0,
+          "slot": "cokernel",
+          "degree": 1,
+          "source_key": "sub0__cokernel__H1",
+          "output_start": 27278,
+          "output_end": 32750,
+          "source_start": 32827,
+          "source_end": 38299,
+          "width": 5472
+        },
+        {
+          "inclusion": 0,
+          "slot": "relative",
+          "degree": 0,
+          "source_key": "sub0__relative__H0",
+          "output_start": 32750,
+          "output_end": 32827,
+          "source_start": 38299,
+          "source_end": 38376,
+          "width": 77
+        },
+        {
+          "inclusion": 0,
+          "slot": "relative",
+          "degree": 1,
+          "source_key": "sub0__relative__H1",
+          "output_start": 32827,
+          "output_end": 38299,
+          "source_start": 38376,
+          "source_end": 43848,
+          "width": 5472
+        },
+        {
+          "inclusion": 0,
+          "slot": "relative",
+          "degree": 2,
+          "source_key": "sub0__relative__H2",
+          "output_start": 38299,
+          "output_end": 41467,
+          "source_start": 43848,
+          "source_end": 47016,
+          "width": 3168
+        },
+        {
+          "inclusion": 1,
+          "slot": "domain",
+          "degree": 0,
+          "source_key": "sub1__domain__H0",
+          "output_start": 41467,
+          "output_end": 41544,
+          "source_start": 11098,
+          "source_end": 11175,
+          "width": 77
+        },
+        {
+          "inclusion": 1,
+          "slot": "domain",
+          "degree": 1,
+          "source_key": "sub1__domain__H1",
+          "output_start": 41544,
+          "output_end": 47016,
+          "source_start": 11175,
+          "source_end": 16647,
+          "width": 5472
+        },
+        {
+          "inclusion": 1,
+          "slot": "kernel",
+          "degree": 0,
+          "source_key": "sub1__kernel__H0",
+          "output_start": 47016,
+          "output_end": 52098,
+          "source_start": 47016,
+          "source_end": 52098,
+          "width": 5082
+        },
+        {
+          "inclusion": 1,
+          "slot": "kernel",
+          "degree": 1,
+          "source_key": "sub1__kernel__H1",
+          "output_start": 52098,
+          "output_end": 57570,
+          "source_start": 52098,
+          "source_end": 57570,
+          "width": 5472
+        },
+        {
+          "inclusion": 1,
+          "slot": "image",
+          "degree": 0,
+          "source_key": "sub1__image__H0",
+          "output_start": 57570,
+          "output_end": 57647,
+          "source_start": 57570,
+          "source_end": 57647,
+          "width": 77
+        },
+        {
+          "inclusion": 1,
+          "slot": "image",
+          "degree": 1,
+          "source_key": "sub1__image__H1",
+          "output_start": 57647,
+          "output_end": 63119,
+          "source_start": 57647,
+          "source_end": 63119,
+          "width": 5472
+        },
+        {
+          "inclusion": 1,
+          "slot": "cokernel",
+          "degree": 0,
+          "source_key": "sub1__cokernel__H0",
+          "output_start": 63119,
+          "output_end": 63196,
+          "source_start": 63119,
+          "source_end": 63196,
+          "width": 77
+        },
+        {
+          "inclusion": 1,
+          "slot": "cokernel",
+          "degree": 1,
+          "source_key": "sub1__cokernel__H1",
+          "output_start": 63196,
+          "output_end": 68668,
+          "source_start": 63196,
+          "source_end": 68668,
+          "width": 5472
+        },
+        {
+          "inclusion": 1,
+          "slot": "relative",
+          "degree": 0,
+          "source_key": "sub1__relative__H0",
+          "output_start": 68668,
+          "output_end": 68745,
+          "source_start": 68668,
+          "source_end": 68745,
+          "width": 77
+        },
+        {
+          "inclusion": 1,
+          "slot": "relative",
+          "degree": 1,
+          "source_key": "sub1__relative__H1",
+          "output_start": 68745,
+          "output_end": 74217,
+          "source_start": 68745,
+          "source_end": 74217,
+          "width": 5472
+        },
+        {
+          "inclusion": 1,
+          "slot": "relative",
+          "degree": 2,
+          "source_key": "sub1__relative__H2",
+          "output_start": 74217,
+          "output_end": 77385,
+          "source_start": 74217,
+          "source_end": 77385,
+          "width": 3168
+        }
+      ],
+      "columns": 77385,
+      "diagram_count": 24,
+      "removed_repeated_sources": [
+        "codomain__H0",
+        "codomain__H1"
+      ],
+      "target_PCA": 480
+    }
+  }
+}

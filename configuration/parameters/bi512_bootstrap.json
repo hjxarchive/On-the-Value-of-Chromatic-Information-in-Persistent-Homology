@@ -1,0 +1,25 @@
+{
+  "samples": 10000,
+  "seed": 0,
+  "RF": {
+    "method": "paired_crossed_seed_cluster_bootstrap",
+    "unit": "simulation condition within fixed test fold",
+    "seed_stream": "SeedSequence([0, 1])",
+    "n_seeds": 10,
+    "n_folds": 5,
+    "fold_weight": "equal",
+    "score": "twelve-class macro-F1; missing classes have F1=0",
+    "common_implementation": "utils/statistics.py: bootstrap_rf_f1",
+    "p_adjustment": "none; outside six-real-world Holm family"
+  },
+  "HC": {
+    "method": "paired condition bootstrap with Hungarian rematching",
+    "unit": "simulation condition across full cohort",
+    "partition": "fixed"
+  },
+  "classwise": {
+    "samples": 10000,
+    "family_size": 12,
+    "method": "paired crossed RF-seed/condition bootstrap; same draws as macro-F1"
+  }
+}

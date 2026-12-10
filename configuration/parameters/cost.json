@@ -1,0 +1,3523 @@
+{
+  "cases": [
+    {
+      "dataset": "PDBbind",
+      "key": "1drv",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/1drv.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/1drv.npz",
+      "n": 225,
+      "counts": [
+        181,
+        44
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "SMP",
+      "key": "test_5200",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/test/005200.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/test/005200.npz",
+      "n": 16,
+      "counts": [
+        7,
+        7,
+        1,
+        1,
+        0
+      ],
+      "split": "test",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1a2k_AB_C_r-l_89",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1a2k_AB_C/r-l_89.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1a2k_AB_C/r-l_89.npz",
+      "n": 185,
+      "counts": [
+        87,
+        98
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient003_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient003_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient003_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "SBU",
+      "key": "000399",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/000399.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/000399.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S001C001P001R001A057.skeleton_18",
+      "colors": 2,
+      "dim": 2,
+      "frame": 18,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S001C001P001R001A057.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S001C001P001R001A057.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0029",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0029.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0029.npz",
+      "n": 200,
+      "counts": [
+        73,
+        127
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient005_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient005_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient005_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1avw_A_B_r-l_98",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1avw_A_B/r-l_98.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1avw_A_B/r-l_98.npz",
+      "n": 167,
+      "counts": [
+        90,
+        77
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "SBU",
+      "key": "001048",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/001048.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/001048.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "1fzj",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/1fzj.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/1fzj.npz",
+      "n": 383,
+      "counts": [
+        315,
+        68
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0111",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0111.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0111.npz",
+      "n": 200,
+      "counts": [
+        73,
+        127
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S002C002P008R001A059.skeleton_4",
+      "colors": 2,
+      "dim": 2,
+      "frame": 4,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S002C002P008R001A059.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S002C002P008R001A059.skeleton.npz",
+      "n": 25,
+      "counts": [
+        25,
+        0
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SMP",
+      "key": "test_5281",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/test/005281.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/test/005281.npz",
+      "n": 19,
+      "counts": [
+        10,
+        7,
+        0,
+        2,
+        0
+      ],
+      "split": "test",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1bui_A_C_r-l_30467",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1bui_A_C/r-l_30467.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1bui_A_C/r-l_30467.npz",
+      "n": 120,
+      "counts": [
+        54,
+        66
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S003C001P019R002A053.skeleton_0",
+      "colors": 2,
+      "dim": 2,
+      "frame": 0,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S003C001P019R002A053.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S003C001P019R002A053.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SBU",
+      "key": "001096",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/001096.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/001096.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "SMP",
+      "key": "test_7106",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/test/007106.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/test/007106.npz",
+      "n": 18,
+      "counts": [
+        9,
+        6,
+        1,
+        2,
+        0
+      ],
+      "split": "test",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0254",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0254.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0254.npz",
+      "n": 200,
+      "counts": [
+        90,
+        110
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "1mrw",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/1mrw.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/1mrw.npz",
+      "n": 262,
+      "counts": [
+        225,
+        37
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient025_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient025_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient025_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "SMP",
+      "key": "test_7501",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/test/007501.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/test/007501.npz",
+      "n": 19,
+      "counts": [
+        10,
+        6,
+        0,
+        3,
+        0
+      ],
+      "split": "test",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "SBU",
+      "key": "001153",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/001153.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/001153.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1cho_E_I_r-l_3",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1cho_E_I/r-l_3.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1cho_E_I/r-l_3.npz",
+      "n": 121,
+      "counts": [
+        83,
+        38
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0534",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0534.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0534.npz",
+      "n": 200,
+      "counts": [
+        77,
+        123
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S003C002P016R001A060.skeleton_29",
+      "colors": 2,
+      "dim": 2,
+      "frame": 29,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S003C002P016R001A060.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S003C002P016R001A060.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "1qbo",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/1qbo.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/1qbo.npz",
+      "n": 179,
+      "counts": [
+        145,
+        34
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient030_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient030_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient030_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "1sdu",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/1sdu.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/1sdu.npz",
+      "n": 273,
+      "counts": [
+        228,
+        45
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0539",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0539.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0539.npz",
+      "n": 200,
+      "counts": [
+        83,
+        117
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient036_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient036_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient036_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1cho_E_I_r-l_72",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1cho_E_I/r-l_72.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1cho_E_I/r-l_72.npz",
+      "n": 120,
+      "counts": [
+        74,
+        46
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "SBU",
+      "key": "001515",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/001515.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/001515.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S006C001P001R001A055.skeleton_22",
+      "colors": 2,
+      "dim": 2,
+      "frame": 22,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S006C001P001R001A055.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S006C001P001R001A055.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_10674",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/010674.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/010674.npz",
+      "n": 17,
+      "counts": [
+        9,
+        6,
+        1,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_13812",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/013812.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/013812.npz",
+      "n": 19,
+      "counts": [
+        11,
+        6,
+        1,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "2evl",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/2evl.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/2evl.npz",
+      "n": 295,
+      "counts": [
+        244,
+        51
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S006C002P022R002A052.skeleton_30",
+      "colors": 2,
+      "dim": 2,
+      "frame": 30,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S006C002P022R002A052.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S006C002P022R002A052.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "test",
+      "unit": "frame"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient037_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient037_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient037_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1ewy_A_C_r-l_80",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1ewy_A_C/r-l_80.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1ewy_A_C/r-l_80.npz",
+      "n": 110,
+      "counts": [
+        54,
+        56
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "SBU",
+      "key": "001915",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/001915.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/001915.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0553",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0553.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0553.npz",
+      "n": 200,
+      "counts": [
+        71,
+        129
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "2nn1",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/2nn1.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/2nn1.npz",
+      "n": 149,
+      "counts": [
+        134,
+        15
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient039_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient039_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient039_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S007C001P017R002A055.skeleton_23",
+      "colors": 2,
+      "dim": 2,
+      "frame": 23,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S007C001P017R002A055.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S007C001P017R002A055.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1f51_AB_E_r-l_25",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1f51_AB_E/r-l_25.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1f51_AB_E/r-l_25.npz",
+      "n": 173,
+      "counts": [
+        107,
+        66
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "SBU",
+      "key": "002190",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/002190.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/002190.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0615",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0615.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0615.npz",
+      "n": 200,
+      "counts": [
+        86,
+        114
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_1389",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/001389.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/001389.npz",
+      "n": 19,
+      "counts": [
+        12,
+        6,
+        0,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_21097",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/021097.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/021097.npz",
+      "n": 16,
+      "counts": [
+        7,
+        5,
+        3,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient040_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient040_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient040_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "2oym",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/2oym.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/2oym.npz",
+      "n": 220,
+      "counts": [
+        198,
+        22
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S007C001P018R001A052.skeleton_1",
+      "colors": 2,
+      "dim": 2,
+      "frame": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S007C001P018R001A052.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S007C001P018R001A052.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1he1_A_C_r-l_66",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1he1_A_C/r-l_66.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1he1_A_C/r-l_66.npz",
+      "n": 151,
+      "counts": [
+        74,
+        77
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "SBU",
+      "key": "002665",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/002665.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/002665.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0785",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0785.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0785.npz",
+      "n": 200,
+      "counts": [
+        85,
+        115
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "SBU",
+      "key": "003030",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/003030.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/003030.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient047_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient047_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient047_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1l9b_LMH_C_r-l_85",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1l9b_LMH_C/r-l_85.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1l9b_LMH_C/r-l_85.npz",
+      "n": 271,
+      "counts": [
+        177,
+        94
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S008C002P031R002A060.skeleton_18",
+      "colors": 2,
+      "dim": 2,
+      "frame": 18,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S008C002P031R002A060.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S008C002P031R002A060.skeleton.npz",
+      "n": 25,
+      "counts": [
+        25,
+        0
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0810",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0810.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0810.npz",
+      "n": 200,
+      "counts": [
+        82,
+        118
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "2p3b",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/2p3b.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/2p3b.npz",
+      "n": 335,
+      "counts": [
+        269,
+        66
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_28070",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/028070.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/028070.npz",
+      "n": 19,
+      "counts": [
+        10,
+        8,
+        0,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1nbf_A_D_r-l_52",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1nbf_A_D/r-l_52.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1nbf_A_D/r-l_52.npz",
+      "n": 165,
+      "counts": [
+        107,
+        58
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient052_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient052_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient052_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0836",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0836.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0836.npz",
+      "n": 200,
+      "counts": [
+        88,
+        112
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "SBU",
+      "key": "003315",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/003315.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/003315.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S008C003P029R001A054.skeleton_28",
+      "colors": 2,
+      "dim": 2,
+      "frame": 28,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S008C003P029R001A054.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S008C003P029R001A054.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "test",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_46559",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/046559.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/046559.npz",
+      "n": 20,
+      "counts": [
+        11,
+        6,
+        1,
+        2,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "3cf8",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/3cf8.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/3cf8.npz",
+      "n": 157,
+      "counts": [
+        135,
+        22
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient057_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient057_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient057_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "SBU",
+      "key": "003377",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/003377.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/003377.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0930",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0930.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0930.npz",
+      "n": 200,
+      "counts": [
+        76,
+        124
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1ook_AB_G_r-l_40",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1ook_AB_G/r-l_40.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1ook_AB_G/r-l_40.npz",
+      "n": 153,
+      "counts": [
+        82,
+        71
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S011C003P018R001A050.skeleton_30",
+      "colors": 2,
+      "dim": 2,
+      "frame": 30,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S011C003P018R001A050.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S011C003P018R001A050.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_48586",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/048586.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/048586.npz",
+      "n": 18,
+      "counts": [
+        9,
+        7,
+        1,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "3czv",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/3czv.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/3czv.npz",
+      "n": 136,
+      "counts": [
+        123,
+        13
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "SBU",
+      "key": "003488",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/003488.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/003488.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "3gs6",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/3gs6.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/3gs6.npz",
+      "n": 170,
+      "counts": [
+        143,
+        27
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1oph_A_B_r-l_59",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1oph_A_B/r-l_59.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1oph_A_B/r-l_59.npz",
+      "n": 185,
+      "counts": [
+        85,
+        100
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S012C002P017R002A053.skeleton_2",
+      "colors": 2,
+      "dim": 2,
+      "frame": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S012C002P017R002A053.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S012C002P017R002A053.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient060_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient060_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient060_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P0968",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P0968.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P0968.npz",
+      "n": 200,
+      "counts": [
+        83,
+        117
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_63086",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/063086.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/063086.npz",
+      "n": 20,
+      "counts": [
+        11,
+        7,
+        1,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S012C003P037R001A060.skeleton_10",
+      "colors": 2,
+      "dim": 2,
+      "frame": 10,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S012C003P037R001A060.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S012C003P037R001A060.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "test",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SBU",
+      "key": "004514",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/004514.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/004514.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "3hku",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/3hku.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/3hku.npz",
+      "n": 200,
+      "counts": [
+        178,
+        22
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1t6g_A_C_r-l_65",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1t6g_A_C/r-l_65.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1t6g_A_C/r-l_65.npz",
+      "n": 136,
+      "counts": [
+        70,
+        66
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P1039",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P1039.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P1039.npz",
+      "n": 200,
+      "counts": [
+        74,
+        126
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_64393",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/064393.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/064393.npz",
+      "n": 18,
+      "counts": [
+        9,
+        7,
+        1,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient071_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient071_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient071_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient076_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient076_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient076_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1tmq_A_B_r-l_38",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1tmq_A_B/r-l_38.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1tmq_A_B/r-l_38.npz",
+      "n": 143,
+      "counts": [
+        81,
+        62
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S013C001P025R002A058.skeleton_23",
+      "colors": 2,
+      "dim": 2,
+      "frame": 23,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S013C001P025R002A058.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S013C001P025R002A058.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SBU",
+      "key": "004525",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/004525.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/004525.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "3zi8",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/3zi8.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/3zi8.npz",
+      "n": 119,
+      "counts": [
+        109,
+        10
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P1067",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P1067.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P1067.npz",
+      "n": 200,
+      "counts": [
+        103,
+        97
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_64935",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/064935.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/064935.npz",
+      "n": 20,
+      "counts": [
+        11,
+        7,
+        1,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "4xt2",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/4xt2.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/4xt2.npz",
+      "n": 234,
+      "counts": [
+        211,
+        23
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1tmq_A_B_r-l_9",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1tmq_A_B/r-l_9.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1tmq_A_B/r-l_9.npz",
+      "n": 181,
+      "counts": [
+        113,
+        68
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S013C002P028R002A059.skeleton_1",
+      "colors": 2,
+      "dim": 2,
+      "frame": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S013C002P028R002A059.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S013C002P028R002A059.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_6676",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/006676.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/006676.npz",
+      "n": 10,
+      "counts": [
+        2,
+        6,
+        0,
+        2,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "SBU",
+      "key": "004970",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/004970.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/004970.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P1073",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P1073.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P1073.npz",
+      "n": 200,
+      "counts": [
+        84,
+        116
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient077_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient077_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient077_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S014C002P015R002A053.skeleton_24",
+      "colors": 2,
+      "dim": 2,
+      "frame": 24,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S014C002P015R002A053.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S014C002P015R002A053.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SBU",
+      "key": "005397",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/005397.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/005397.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient084_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient084_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient084_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "5jsj",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/5jsj.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/5jsj.npz",
+      "n": 253,
+      "counts": [
+        203,
+        50
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_67662",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/067662.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/067662.npz",
+      "n": 17,
+      "counts": [
+        8,
+        6,
+        2,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P1113",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P1113.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P1113.npz",
+      "n": 200,
+      "counts": [
+        77,
+        123
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "1yvb_A_I_r-l_1292",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/1yvb_A_I/r-l_1292.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/1yvb_A_I/r-l_1292.npz",
+      "n": 109,
+      "counts": [
+        67,
+        42
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "SBU",
+      "key": "005428",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/005428.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/005428.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_69496",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/069496.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/069496.npz",
+      "n": 20,
+      "counts": [
+        11,
+        7,
+        1,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient085_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient085_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient085_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "5tpx",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/5tpx.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/5tpx.npz",
+      "n": 152,
+      "counts": [
+        125,
+        27
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "2a5t_A_B_r-l_72",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/2a5t_A_B/r-l_72.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/2a5t_A_B/r-l_72.npz",
+      "n": 176,
+      "counts": [
+        99,
+        77
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P1153",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P1153.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P1153.npz",
+      "n": 200,
+      "counts": [
+        83,
+        117
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S016C001P008R002A055.skeleton_21",
+      "colors": 2,
+      "dim": 2,
+      "frame": 21,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S016C001P008R002A055.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S016C001P008R002A055.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SBU",
+      "key": "006199",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/006199.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/006199.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "6exi",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/6exi.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/6exi.npz",
+      "n": 191,
+      "counts": [
+        172,
+        19
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "2ckh_A_B_r-l_96",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/2ckh_A_B/r-l_96.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/2ckh_A_B/r-l_96.npz",
+      "n": 104,
+      "counts": [
+        60,
+        44
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S016C002P019R002A055.skeleton_14",
+      "colors": 2,
+      "dim": 2,
+      "frame": 14,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S016C002P019R002A055.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S016C002P019R002A055.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_81445",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/081445.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/081445.npz",
+      "n": 14,
+      "counts": [
+        5,
+        5,
+        3,
+        1,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient088_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient088_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient088_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P1284",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P1284.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P1284.npz",
+      "n": 200,
+      "counts": [
+        71,
+        129
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "SBU",
+      "key": "006468",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/006468.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/006468.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "2goo_A_C_r-l_44",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/2goo_A_C/r-l_44.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/2goo_A_C/r-l_44.npz",
+      "n": 107,
+      "counts": [
+        54,
+        53
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S016C002P025R001A053.skeleton_6",
+      "colors": 2,
+      "dim": 2,
+      "frame": 6,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S016C002P025R001A053.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S016C002P025R001A053.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient089_ED",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient089_ED.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient089_ED.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P1292",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P1292.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P1292.npz",
+      "n": 200,
+      "counts": [
+        82,
+        118
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "SMP",
+      "key": "train_95370",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/train/095370.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/train/095370.npz",
+      "n": 20,
+      "counts": [
+        11,
+        6,
+        1,
+        2,
+        0
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "6fhk",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/6fhk.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/6fhk.npz",
+      "n": 190,
+      "counts": [
+        163,
+        27
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "DOCKGROUND",
+      "key": "3pro_A_C_r-l_24",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/DOCKGROUND/Coordinates/3pro_A_C/r-l_24.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/DOCKGROUND/3pro_A_C/r-l_24.npz",
+      "n": 155,
+      "counts": [
+        73,
+        82
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pose"
+    },
+    {
+      "dataset": "SMP",
+      "key": "val_6054",
+      "colors": 5,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SMP_QM9/Coordinates/val/006054.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SMP_QM9/val/006054.npz",
+      "n": 17,
+      "counts": [
+        8,
+        7,
+        0,
+        2,
+        0
+      ],
+      "split": "val",
+      "frame": null,
+      "unit": "molecule"
+    },
+    {
+      "dataset": "NTU",
+      "key": "S017C003P015R002A050.skeleton_2",
+      "colors": 2,
+      "dim": 2,
+      "frame": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/NTU60_Mutual/Coordinates/S017C003P015R002A050.skeleton.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/NTU60_Mutual/S017C003P015R002A050.skeleton.npz",
+      "n": 50,
+      "counts": [
+        25,
+        25
+      ],
+      "split": "train",
+      "unit": "frame"
+    },
+    {
+      "dataset": "Bi512",
+      "key": "P1367",
+      "colors": 2,
+      "dim": 1,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/Bi512/Coordinates/P1367.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/Bi512/P1367.npz",
+      "n": 200,
+      "counts": [
+        90,
+        110
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "pattern"
+    },
+    {
+      "dataset": "ACDC",
+      "key": "patient096_ES",
+      "colors": 3,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/ACDC/Coordinates/patient096_ES.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/ACDC/patient096_ES.npz",
+      "n": 1536,
+      "counts": [
+        512,
+        512,
+        512
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "cardiac phase"
+    },
+    {
+      "dataset": "PDBbind",
+      "key": "6i8y",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/PDBbind_v2020/Coordinates/train/6i8y.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/PDBbind_v2020/train/6i8y.npz",
+      "n": 119,
+      "counts": [
+        95,
+        24
+      ],
+      "split": "train",
+      "frame": null,
+      "unit": "complex"
+    },
+    {
+      "dataset": "SBU",
+      "key": "006820",
+      "colors": 2,
+      "dim": 2,
+      "input": "runs/<RUN_NAME>/preprocessed_data/datasets/SBU/Coordinates/006820.npz",
+      "reference": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams/SBU/006820.npz",
+      "n": 30,
+      "counts": [
+        15,
+        15
+      ],
+      "split": null,
+      "frame": null,
+      "unit": "frame"
+    }
+  ],
+  "selection": {
+    "seed": 20261112,
+    "samples_per_dataset": 20,
+    "population": {
+      "Bi512": {
+        "jobs": 1448,
+        "point_clouds": 1448
+      },
+      "SMP": {
+        "jobs": 129433,
+        "point_clouds": 129433
+      },
+      "PDBbind": {
+        "jobs": 5312,
+        "point_clouds": 5312
+      },
+      "DOCKGROUND": {
+        "jobs": 6605,
+        "point_clouds": 6605
+      },
+      "SBU": {
+        "jobs": 6822,
+        "point_clouds": 6822
+      },
+      "NTU": {
+        "jobs": 10347,
+        "point_clouds": 331104
+      },
+      "ACDC": {
+        "jobs": 200,
+        "point_clouds": 200
+      }
+    },
+    "policy": "Uniform sample without replacement from each frozen point-cloud cohort. NTU: 20 distinct clips then one uniform frame of 32 per clip. ACDC: 20 distinct patients then randomly assign 10 ED/10 ES phases. No within-cloud thinning; no runtime- or outcome-based selection/replacement.",
+    "units": {
+      "Bi512": "pattern",
+      "SMP": "molecule",
+      "PDBbind": "complex",
+      "DOCKGROUND": "pose",
+      "SBU": "frame",
+      "NTU": "frame",
+      "ACDC": "cardiac phase"
+    },
+    "selected": [
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0029",
+          "index": 25
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0111",
+          "index": 102
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0254",
+          "index": 234
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0534",
+          "index": 497
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0539",
+          "index": 501
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0553",
+          "index": 513
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0615",
+          "index": 574
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0785",
+          "index": 736
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0810",
+          "index": 760
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0836",
+          "index": 786
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0930",
+          "index": 875
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P0968",
+          "index": 912
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P1039",
+          "index": 980
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P1067",
+          "index": 1006
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P1073",
+          "index": 1012
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P1113",
+          "index": 1050
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P1153",
+          "index": 1086
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P1284",
+          "index": 1211
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P1292",
+          "index": 1218
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "Bi512",
+          "key": "P1367",
+          "index": 1287
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "test_5200",
+          "split": "test",
+          "index": 5200
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "test_5281",
+          "split": "test",
+          "index": 5281
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "test_7106",
+          "split": "test",
+          "index": 7106
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "test_7501",
+          "split": "test",
+          "index": 7501
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_10674",
+          "split": "train",
+          "index": 10674
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_13812",
+          "split": "train",
+          "index": 13812
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_1389",
+          "split": "train",
+          "index": 1389
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_21097",
+          "split": "train",
+          "index": 21097
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_28070",
+          "split": "train",
+          "index": 28070
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_46559",
+          "split": "train",
+          "index": 46559
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_48586",
+          "split": "train",
+          "index": 48586
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_63086",
+          "split": "train",
+          "index": 63086
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_64393",
+          "split": "train",
+          "index": 64393
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_64935",
+          "split": "train",
+          "index": 64935
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_6676",
+          "split": "train",
+          "index": 6676
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_67662",
+          "split": "train",
+          "index": 67662
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_69496",
+          "split": "train",
+          "index": 69496
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_81445",
+          "split": "train",
+          "index": 81445
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "train_95370",
+          "split": "train",
+          "index": 95370
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SMP",
+          "key": "val_6054",
+          "split": "val",
+          "index": 6054
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "1drv",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "1fzj",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "1mrw",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "1qbo",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "1sdu",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "2evl",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "2nn1",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "2oym",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "2p3b",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "3cf8",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "3czv",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "3gs6",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "3hku",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "3zi8",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "4xt2",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "5jsj",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "5tpx",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "6exi",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "6fhk",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "PDBbind",
+          "key": "6i8y",
+          "split": "train"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1a2k_AB_C_r-l_89",
+          "target": "1a2k_AB_C",
+          "pose": "r-l_89"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1avw_A_B_r-l_98",
+          "target": "1avw_A_B",
+          "pose": "r-l_98"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1bui_A_C_r-l_30467",
+          "target": "1bui_A_C",
+          "pose": "r-l_30467"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1cho_E_I_r-l_3",
+          "target": "1cho_E_I",
+          "pose": "r-l_3"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1cho_E_I_r-l_72",
+          "target": "1cho_E_I",
+          "pose": "r-l_72"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1ewy_A_C_r-l_80",
+          "target": "1ewy_A_C",
+          "pose": "r-l_80"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1f51_AB_E_r-l_25",
+          "target": "1f51_AB_E",
+          "pose": "r-l_25"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1he1_A_C_r-l_66",
+          "target": "1he1_A_C",
+          "pose": "r-l_66"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1l9b_LMH_C_r-l_85",
+          "target": "1l9b_LMH_C",
+          "pose": "r-l_85"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1nbf_A_D_r-l_52",
+          "target": "1nbf_A_D",
+          "pose": "r-l_52"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1ook_AB_G_r-l_40",
+          "target": "1ook_AB_G",
+          "pose": "r-l_40"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1oph_A_B_r-l_59",
+          "target": "1oph_A_B",
+          "pose": "r-l_59"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1t6g_A_C_r-l_65",
+          "target": "1t6g_A_C",
+          "pose": "r-l_65"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1tmq_A_B_r-l_38",
+          "target": "1tmq_A_B",
+          "pose": "r-l_38"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1tmq_A_B_r-l_9",
+          "target": "1tmq_A_B",
+          "pose": "r-l_9"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "1yvb_A_I_r-l_1292",
+          "target": "1yvb_A_I",
+          "pose": "r-l_1292"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "2a5t_A_B_r-l_72",
+          "target": "2a5t_A_B",
+          "pose": "r-l_72"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "2ckh_A_B_r-l_96",
+          "target": "2ckh_A_B",
+          "pose": "r-l_96"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "2goo_A_C_r-l_44",
+          "target": "2goo_A_C",
+          "pose": "r-l_44"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "DOCKGROUND",
+          "key": "3pro_A_C_r-l_24",
+          "target": "3pro_A_C",
+          "pose": "r-l_24"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "000399",
+          "index": 399
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "001048",
+          "index": 1048
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "001096",
+          "index": 1096
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "001153",
+          "index": 1153
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "001515",
+          "index": 1515
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "001915",
+          "index": 1915
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "002190",
+          "index": 2190
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "002665",
+          "index": 2665
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "003030",
+          "index": 3030
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "003315",
+          "index": 3315
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "003377",
+          "index": 3377
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "003488",
+          "index": 3488
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "004514",
+          "index": 4514
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "004525",
+          "index": 4525
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "004970",
+          "index": 4970
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "005397",
+          "index": 5397
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "005428",
+          "index": 5428
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "006199",
+          "index": 6199
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "006468",
+          "index": 6468
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "SBU",
+          "key": "006820",
+          "index": 6820
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S001C001P001R001A057.skeleton",
+          "split": "train"
+        },
+        "frame": 18
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S002C002P008R001A059.skeleton",
+          "split": "train"
+        },
+        "frame": 4
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S003C001P019R002A053.skeleton",
+          "split": "train"
+        },
+        "frame": 0
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S003C002P016R001A060.skeleton",
+          "split": "train"
+        },
+        "frame": 29
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S006C001P001R001A055.skeleton",
+          "split": "train"
+        },
+        "frame": 22
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S006C002P022R002A052.skeleton",
+          "split": "test"
+        },
+        "frame": 30
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S007C001P017R002A055.skeleton",
+          "split": "train"
+        },
+        "frame": 23
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S007C001P018R001A052.skeleton",
+          "split": "train"
+        },
+        "frame": 1
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S008C002P031R002A060.skeleton",
+          "split": "train"
+        },
+        "frame": 18
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S008C003P029R001A054.skeleton",
+          "split": "test"
+        },
+        "frame": 28
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S011C003P018R001A050.skeleton",
+          "split": "train"
+        },
+        "frame": 30
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S012C002P017R002A053.skeleton",
+          "split": "train"
+        },
+        "frame": 2
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S012C003P037R001A060.skeleton",
+          "split": "test"
+        },
+        "frame": 10
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S013C001P025R002A058.skeleton",
+          "split": "train"
+        },
+        "frame": 23
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S013C002P028R002A059.skeleton",
+          "split": "train"
+        },
+        "frame": 1
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S014C002P015R002A053.skeleton",
+          "split": "train"
+        },
+        "frame": 24
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S016C001P008R002A055.skeleton",
+          "split": "train"
+        },
+        "frame": 21
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S016C002P019R002A055.skeleton",
+          "split": "train"
+        },
+        "frame": 14
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S016C002P025R001A053.skeleton",
+          "split": "train"
+        },
+        "frame": 6
+      },
+      {
+        "job": {
+          "dataset": "NTU",
+          "key": "S017C003P015R002A050.skeleton",
+          "split": "train"
+        },
+        "frame": 2
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient003_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient005_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient025_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient030_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient036_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient037_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient039_ES"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient040_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient047_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient052_ES"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient057_ES"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient060_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient071_ES"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient076_ES"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient077_ES"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient084_ES"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient085_ES"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient088_ES"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient089_ED"
+        },
+        "frame": null
+      },
+      {
+        "job": {
+          "dataset": "ACDC",
+          "key": "patient096_ES"
+        },
+        "frame": null
+      }
+    ],
+    "execution_order": "Twenty rounds of one specimen per dataset; independently shuffled dataset order per round with NumPy default_rng(20261112). B_chi/SP_chi order alternates by specimen."
+  },
+  "protocol": {
+    "status": "measure locally with Notebook 05",
+    "python": "3.13.15",
+    "B_chi": "GUDHI 3.13.0 ordinary alpha",
+    "SP_chi": "Chalc 15.0.1 / Phimaker 0.5.0 singleton-versus-rest",
+    "threads_per_method": 1,
+    "note": "Each specimen and method is measured in a fresh process with one native/numerical thread.",
+    "diagram_directory": "runs/<RUN_NAME>/preprocessed_data/persistence_diagrams",
+    "interval_filter": "finite death-birth > where(abs(death)>0.01,1e-8,1e-12) + 1e-5*abs(death); essential intervals retained",
+    "ntu_joints_per_actor": 25,
+    "measurement_reference": "runs/<RUN_NAME>/appendix/computational_cost/AllBenchmarks__B_chi-SP_chi__sample__seed20261112__cost_results.json"
+  }
+}

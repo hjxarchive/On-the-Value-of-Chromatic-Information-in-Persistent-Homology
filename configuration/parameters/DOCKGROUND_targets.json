@@ -1,0 +1,368 @@
+[
+  {
+    "complex": "1a2k_AB_C",
+    "fold": 0,
+    "group": 0,
+    "poses": 102
+  },
+  {
+    "complex": "1a2y_AB_C",
+    "fold": 3,
+    "group": 25,
+    "poses": 110
+  },
+  {
+    "complex": "1akj_AB_DE",
+    "fold": 1,
+    "group": 11,
+    "poses": 110
+  },
+  {
+    "complex": "1avw_A_B",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "1bth_LH_P",
+    "fold": 2,
+    "group": 21,
+    "poses": 101
+  },
+  {
+    "complex": "1bui_A_C",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "1bui_B_C",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "1bvn_P_T",
+    "fold": 3,
+    "group": 22,
+    "poses": 110
+  },
+  {
+    "complex": "1cho_E_I",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "1dfj_E_I",
+    "fold": 1,
+    "group": 12,
+    "poses": 109
+  },
+  {
+    "complex": "1e96_A_B",
+    "fold": 0,
+    "group": 1,
+    "poses": 110
+  },
+  {
+    "complex": "1ewy_A_C",
+    "fold": 1,
+    "group": 20,
+    "poses": 110
+  },
+  {
+    "complex": "1ezu_AB_C",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "1f51_AB_E",
+    "fold": 3,
+    "group": 23,
+    "poses": 110
+  },
+  {
+    "complex": "1f6m_A_C",
+    "fold": 0,
+    "group": 2,
+    "poses": 110
+  },
+  {
+    "complex": "1fm9_A_D",
+    "fold": 3,
+    "group": 24,
+    "poses": 110
+  },
+  {
+    "complex": "1g20_AB_EF",
+    "fold": 0,
+    "group": 4,
+    "poses": 110
+  },
+  {
+    "complex": "1g6v_A_K",
+    "fold": 3,
+    "group": 25,
+    "poses": 108
+  },
+  {
+    "complex": "1gpq_A_D",
+    "fold": 3,
+    "group": 25,
+    "poses": 110
+  },
+  {
+    "complex": "1gpw_A_B",
+    "fold": 1,
+    "group": 14,
+    "poses": 110
+  },
+  {
+    "complex": "1he1_A_C",
+    "fold": 0,
+    "group": 1,
+    "poses": 110
+  },
+  {
+    "complex": "1he8_A_B",
+    "fold": 0,
+    "group": 1,
+    "poses": 101
+  },
+  {
+    "complex": "1hxy_AB_D",
+    "fold": 1,
+    "group": 15,
+    "poses": 102
+  },
+  {
+    "complex": "1jps_LH_T",
+    "fold": 3,
+    "group": 25,
+    "poses": 110
+  },
+  {
+    "complex": "1ku6_A_B",
+    "fold": 0,
+    "group": 5,
+    "poses": 110
+  },
+  {
+    "complex": "1l9b_LMH_C",
+    "fold": 3,
+    "group": 25,
+    "poses": 110
+  },
+  {
+    "complex": "1ma9_A_B",
+    "fold": 0,
+    "group": 3,
+    "poses": 110
+  },
+  {
+    "complex": "1nbf_A_D",
+    "fold": 1,
+    "group": 13,
+    "poses": 110
+  },
+  {
+    "complex": "1ook_AB_G",
+    "fold": 2,
+    "group": 21,
+    "poses": 104
+  },
+  {
+    "complex": "1oph_A_B",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "1p7q_AB_D",
+    "fold": 1,
+    "group": 11,
+    "poses": 104
+  },
+  {
+    "complex": "1ppf_E_I",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "1r0r_E_I",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "1r4m_AB_I",
+    "fold": 1,
+    "group": 13,
+    "poses": 101
+  },
+  {
+    "complex": "1s6v_A_B",
+    "fold": 3,
+    "group": 25,
+    "poses": 104
+  },
+  {
+    "complex": "1t6g_A_C",
+    "fold": 0,
+    "group": 6,
+    "poses": 110
+  },
+  {
+    "complex": "1tmq_A_B",
+    "fold": 3,
+    "group": 22,
+    "poses": 110
+  },
+  {
+    "complex": "1tx6_A_I",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "1u7f_A_B",
+    "fold": 1,
+    "group": 16,
+    "poses": 110
+  },
+  {
+    "complex": "1uex_AB_C",
+    "fold": 1,
+    "group": 17,
+    "poses": 101
+  },
+  {
+    "complex": "1ugh_E_I",
+    "fold": 0,
+    "group": 7,
+    "poses": 110
+  },
+  {
+    "complex": "1w1i_A_F",
+    "fold": 3,
+    "group": 26,
+    "poses": 104
+  },
+  {
+    "complex": "1wej_LH_F",
+    "fold": 3,
+    "group": 25,
+    "poses": 110
+  },
+  {
+    "complex": "1wq1_R_G",
+    "fold": 0,
+    "group": 1,
+    "poses": 110
+  },
+  {
+    "complex": "1xd3_A_B",
+    "fold": 1,
+    "group": 13,
+    "poses": 110
+  },
+  {
+    "complex": "1xx9_A_CD",
+    "fold": 2,
+    "group": 21,
+    "poses": 102
+  },
+  {
+    "complex": "1yvb_A_I",
+    "fold": 0,
+    "group": 8,
+    "poses": 110
+  },
+  {
+    "complex": "1zy8_AB_K1",
+    "fold": 1,
+    "group": 18,
+    "poses": 110
+  },
+  {
+    "complex": "1zy8_AB_K2",
+    "fold": 1,
+    "group": 18,
+    "poses": 110
+  },
+  {
+    "complex": "2a5t_A_B",
+    "fold": 3,
+    "group": 27,
+    "poses": 101
+  },
+  {
+    "complex": "2bkr_A_B",
+    "fold": 1,
+    "group": 13,
+    "poses": 110
+  },
+  {
+    "complex": "2bnq_AB_DE",
+    "fold": 1,
+    "group": 11,
+    "poses": 101
+  },
+  {
+    "complex": "2btf_A_P",
+    "fold": 0,
+    "group": 3,
+    "poses": 110
+  },
+  {
+    "complex": "2ckh_A_B",
+    "fold": 0,
+    "group": 9,
+    "poses": 110
+  },
+  {
+    "complex": "2fi4_E_I",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "2goo_A_C",
+    "fold": 1,
+    "group": 19,
+    "poses": 110
+  },
+  {
+    "complex": "2kai_AB_I",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "2sni_E_I",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  },
+  {
+    "complex": "3fap_A_B",
+    "fold": 3,
+    "group": 28,
+    "poses": 110
+  },
+  {
+    "complex": "3pro_A_C",
+    "fold": 0,
+    "group": 10,
+    "poses": 110
+  },
+  {
+    "complex": "3sic_E_I",
+    "fold": 2,
+    "group": 21,
+    "poses": 110
+  }
+]

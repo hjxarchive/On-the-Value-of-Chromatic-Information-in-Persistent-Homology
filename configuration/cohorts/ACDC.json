@@ -1,0 +1,406 @@
+{
+  "dataset": "ACDC",
+  "rows": 100,
+  "records": [
+    {
+      "id": "patient001",
+      "fold": 3
+    },
+    {
+      "id": "patient002",
+      "fold": 0
+    },
+    {
+      "id": "patient003",
+      "fold": 3
+    },
+    {
+      "id": "patient004",
+      "fold": 1
+    },
+    {
+      "id": "patient005",
+      "fold": 2
+    },
+    {
+      "id": "patient006",
+      "fold": 3
+    },
+    {
+      "id": "patient007",
+      "fold": 1
+    },
+    {
+      "id": "patient008",
+      "fold": 2
+    },
+    {
+      "id": "patient009",
+      "fold": 0
+    },
+    {
+      "id": "patient010",
+      "fold": 0
+    },
+    {
+      "id": "patient011",
+      "fold": 1
+    },
+    {
+      "id": "patient012",
+      "fold": 2
+    },
+    {
+      "id": "patient013",
+      "fold": 1
+    },
+    {
+      "id": "patient014",
+      "fold": 1
+    },
+    {
+      "id": "patient015",
+      "fold": 3
+    },
+    {
+      "id": "patient016",
+      "fold": 2
+    },
+    {
+      "id": "patient017",
+      "fold": 0
+    },
+    {
+      "id": "patient018",
+      "fold": 0
+    },
+    {
+      "id": "patient019",
+      "fold": 3
+    },
+    {
+      "id": "patient020",
+      "fold": 2
+    },
+    {
+      "id": "patient021",
+      "fold": 2
+    },
+    {
+      "id": "patient022",
+      "fold": 0
+    },
+    {
+      "id": "patient023",
+      "fold": 3
+    },
+    {
+      "id": "patient024",
+      "fold": 3
+    },
+    {
+      "id": "patient025",
+      "fold": 0
+    },
+    {
+      "id": "patient026",
+      "fold": 2
+    },
+    {
+      "id": "patient027",
+      "fold": 3
+    },
+    {
+      "id": "patient028",
+      "fold": 3
+    },
+    {
+      "id": "patient029",
+      "fold": 2
+    },
+    {
+      "id": "patient030",
+      "fold": 0
+    },
+    {
+      "id": "patient031",
+      "fold": 0
+    },
+    {
+      "id": "patient032",
+      "fold": 0
+    },
+    {
+      "id": "patient033",
+      "fold": 3
+    },
+    {
+      "id": "patient034",
+      "fold": 1
+    },
+    {
+      "id": "patient035",
+      "fold": 2
+    },
+    {
+      "id": "patient036",
+      "fold": 1
+    },
+    {
+      "id": "patient037",
+      "fold": 1
+    },
+    {
+      "id": "patient038",
+      "fold": 2
+    },
+    {
+      "id": "patient039",
+      "fold": 1
+    },
+    {
+      "id": "patient040",
+      "fold": 1
+    },
+    {
+      "id": "patient041",
+      "fold": 3
+    },
+    {
+      "id": "patient042",
+      "fold": 2
+    },
+    {
+      "id": "patient043",
+      "fold": 2
+    },
+    {
+      "id": "patient044",
+      "fold": 1
+    },
+    {
+      "id": "patient045",
+      "fold": 2
+    },
+    {
+      "id": "patient046",
+      "fold": 0
+    },
+    {
+      "id": "patient047",
+      "fold": 1
+    },
+    {
+      "id": "patient048",
+      "fold": 1
+    },
+    {
+      "id": "patient049",
+      "fold": 0
+    },
+    {
+      "id": "patient050",
+      "fold": 3
+    },
+    {
+      "id": "patient051",
+      "fold": 0
+    },
+    {
+      "id": "patient052",
+      "fold": 2
+    },
+    {
+      "id": "patient053",
+      "fold": 3
+    },
+    {
+      "id": "patient054",
+      "fold": 3
+    },
+    {
+      "id": "patient055",
+      "fold": 1
+    },
+    {
+      "id": "patient056",
+      "fold": 0
+    },
+    {
+      "id": "patient057",
+      "fold": 0
+    },
+    {
+      "id": "patient058",
+      "fold": 1
+    },
+    {
+      "id": "patient059",
+      "fold": 2
+    },
+    {
+      "id": "patient060",
+      "fold": 3
+    },
+    {
+      "id": "patient061",
+      "fold": 3
+    },
+    {
+      "id": "patient062",
+      "fold": 0
+    },
+    {
+      "id": "patient063",
+      "fold": 2
+    },
+    {
+      "id": "patient064",
+      "fold": 0
+    },
+    {
+      "id": "patient065",
+      "fold": 0
+    },
+    {
+      "id": "patient066",
+      "fold": 3
+    },
+    {
+      "id": "patient067",
+      "fold": 1
+    },
+    {
+      "id": "patient068",
+      "fold": 2
+    },
+    {
+      "id": "patient069",
+      "fold": 2
+    },
+    {
+      "id": "patient070",
+      "fold": 3
+    },
+    {
+      "id": "patient071",
+      "fold": 2
+    },
+    {
+      "id": "patient072",
+      "fold": 2
+    },
+    {
+      "id": "patient073",
+      "fold": 1
+    },
+    {
+      "id": "patient074",
+      "fold": 3
+    },
+    {
+      "id": "patient075",
+      "fold": 0
+    },
+    {
+      "id": "patient076",
+      "fold": 3
+    },
+    {
+      "id": "patient077",
+      "fold": 1
+    },
+    {
+      "id": "patient078",
+      "fold": 1
+    },
+    {
+      "id": "patient079",
+      "fold": 1
+    },
+    {
+      "id": "patient080",
+      "fold": 0
+    },
+    {
+      "id": "patient081",
+      "fold": 1
+    },
+    {
+      "id": "patient082",
+      "fold": 0
+    },
+    {
+      "id": "patient083",
+      "fold": 0
+    },
+    {
+      "id": "patient084",
+      "fold": 3
+    },
+    {
+      "id": "patient085",
+      "fold": 1
+    },
+    {
+      "id": "patient086",
+      "fold": 3
+    },
+    {
+      "id": "patient087",
+      "fold": 1
+    },
+    {
+      "id": "patient088",
+      "fold": 3
+    },
+    {
+      "id": "patient089",
+      "fold": 3
+    },
+    {
+      "id": "patient090",
+      "fold": 3
+    },
+    {
+      "id": "patient091",
+      "fold": 1
+    },
+    {
+      "id": "patient092",
+      "fold": 2
+    },
+    {
+      "id": "patient093",
+      "fold": 2
+    },
+    {
+      "id": "patient094",
+      "fold": 0
+    },
+    {
+      "id": "patient095",
+      "fold": 2
+    },
+    {
+      "id": "patient096",
+      "fold": 1
+    },
+    {
+      "id": "patient097",
+      "fold": 2
+    },
+    {
+      "id": "patient098",
+      "fold": 0
+    },
+    {
+      "id": "patient099",
+      "fold": 2
+    },
+    {
+      "id": "patient100",
+      "fold": 0
+    }
+  ]
+}

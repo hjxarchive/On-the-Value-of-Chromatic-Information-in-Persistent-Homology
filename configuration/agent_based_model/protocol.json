@@ -1,0 +1,42 @@
+{
+  "engine": "bhaskar_matlab_behavior_v1",
+  "upstream_commit": "637d0c82b5d3b0cfb9cd934d50dc541f55f297ef",
+  "upstream_source": "Parameter Sweeps/Differential Adhesion/coculture_model.m",
+  "box_half_width": 10,
+  "n_cells": 200,
+  "color_probabilities": [
+    0.4,
+    0.6
+  ],
+  "cutoff": 1.5,
+  "lA": 14,
+  "lR": 0.5,
+  "polarity": 0.005,
+  "polarity_duration": 2500,
+  "dt": 0.02,
+  "matlab_end_time": 5000000,
+  "updates": 5000001,
+  "initial_min_separation": 1,
+  "initial_coordinate_range": [
+    -8.4,
+    8.4
+  ],
+  "initial_separation_relaxation": false,
+  "boundary": "upstream ghost algorithm, including corner omissions; reciprocal forces retained",
+  "feature_boundary": "planar",
+  "cell_division": false,
+  "seed_rule": "task_id + 512 * replicate_id",
+  "rng": "MT19937 / 53-bit uniform; exact MATLAB seeded trajectory not certified",
+  "adhesion_levels": [
+    0,
+    0.01,
+    0.05,
+    0.09,
+    0.13,
+    0.17,
+    0.21,
+    0.25
+  ],
+  "generation_jobs": 1536,
+  "folds_used_for_generation": false
+}
