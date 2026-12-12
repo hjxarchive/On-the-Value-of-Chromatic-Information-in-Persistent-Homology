@@ -8,6 +8,8 @@ This repository provides code for reproducing the experiments in *On the Value o
 
 The experiments use **Python 3.13.15**. The packages and versions needed to set up this environment are listed in [`requirements.txt`](requirements.txt) (a **C++17 compiler** is additionally required only for generating new simulated patterns).
 
+Notebook 04 optionally uses a C compiler (`clang` by default, configurable via `CC`) on macOS/Linux to accelerate SMP/QM9 regression; it uses SciPy when this acceleration is unavailable.
+
 Install **Python 3.13.15** before running the commands below. On Windows, ensure that the Python launcher (`py`) is also installed.
 
 The following commands create a virtual environment and install the required packages. Run the commands for your operating system in the folder containing `requirements.txt`.
